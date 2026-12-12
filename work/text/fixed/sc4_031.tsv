@@ -74,8 +74,8 @@
 05677	text/xlast#170	1	PLAYSTATION®Networkで10回勝利せよ	PLAYSTATION®Network에서 10회 승리하라
 05678	text/xlast#171	1	Sキャリバー(究極体)を手に入れよ	S칼리버(궁극체)를 손에 넣어라
 05679	text/xlast#172	1	Sキャリバー(究極体)を手に入れた	S칼리버(궁극체)를 손에 넣었다
-05680	text/xlast#173	1	Sエッジ(究極体)を手に入れよ	S에지(궁극체)를 손에 넣어라
-05681	text/xlast#174	1	Sエッジ(究極体)を手に入れた	S에지(궁극체)를 손에 넣었다
+05680	text/xlast#173	1	Sエッジ(究極体)を手に入れよ	S엣지(궁극체)를 손에 넣어라
+05681	text/xlast#174	1	Sエッジ(究極体)を手に入れた	S엣지(궁극체)를 손에 넣었다
 05682	text/xlast#175	1	【TOWER OF LOST SOULS】で「登り」を制覇せよ	【TOWER OF LOST SOULS】에서 「올라가기」를 제패하라
 05683	text/xlast#176	1	【TOWER OF LOST SOULS】で「登り」を制覇した	【TOWER OF LOST SOULS】에서 「올라가기」를 제패했다
 05684	text/xlast#177	1	Xbox LIVEで20種類のスタイルと対戦せよ	Xbox LIVE에서 20종류의 스타일과 대전하라
@@ -92,9 +92,9 @@
 05695	tectext/waza_01#9	2	ふみかり	후미카리
 05696	tectext/waza_01#11	2	高天神楽	고천신악
 05697	tectext/waza_01#14	2	たかまかぐら	타카마카구라
-05698	tectext/waza_01#16	2	旋掛～霞	선괘~하
+05698	tectext/waza_01#16	2	旋掛～霞	선괘~안개
 05699	tectext/waza_01#19	3	つむじがけ	츠무지가케
-05700	tectext/waza_01#21	2	断金剛～霞	단금강~하
+05700	tectext/waza_01#21	2	断金剛～霞	단금강~안개
 05701	tectext/waza_01#24	2	たちこんごう	타치콘고
 05702	tectext/waza_01#25	2	霞中$Q35/.$Q34/	하 중$Q35/.$Q34/
 05703	tectext/waza_01#26	2	鮒突	부돌
@@ -145,9 +145,9 @@
 05748	tectext/waza_01#149	1	かいなこがね	카이나코가네
 05749	tectext/waza_01#151	2	獅子噛	사자교
 05750	tectext/waza_01#154	2	ししがみ	시시가미
-05751	tectext/waza_01#156	2	離レ是藤	이시등
+05751	tectext/waza_01#156	2	離レ是藤	코레후지(이)
 05752	tectext/waza_01#159	2	はなれこれふじ	하나레코레후지
-05753	tectext/waza_01#161	1	天囃子	천장단
+05753	tectext/waza_01#161	1	天囃子	천잡자
 05754	tectext/waza_01#164	1	あまばやし	아마바야시
 05755	tectext/waza_01#166	1	燻	훈
 05756	tectext/waza_01#169	1	いぶし	이부시
@@ -155,12 +155,12 @@
 05758	tectext/waza_01#174	1	みねばやし	미네바야시
 05759	tectext/waza_01#176	1	溜リ風穴	유풍혈
 05760	tectext/waza_01#179	2	たまりかざあな	타마리카자아나
-05761	tectext/waza_01#181	1	溜リ風穴～霞	유풍혈~하
+05761	tectext/waza_01#181	1	溜リ風穴～霞	유풍혈~안개
 05762	tectext/waza_01#186	1	差踏岩戸割	차답암호할
 05763	tectext/waza_01#189	2	さしふみいわとわり	사시후미이와토와리
 05764	tectext/waza_01#191	1	差踏岩戸割（ホールド）	차답암호할（홀드）
 05765	tectext/waza_01#195	31	しゃがみ$Q34/	웅크려$Q34/
-05766	tectext/waza_01#196	1	土囃子	토장단
+05766	tectext/waza_01#196	1	土囃子	토잡자
 05767	tectext/waza_01#199	1	つちばやし	츠치바야시
 05768	tectext/waza_01#200	11	しゃがみ$Q26/$Q34/	웅크려$Q26/$Q34/
 05769	tectext/waza_01#201	1	節穴	절혈
@@ -171,7 +171,7 @@
 05774	tectext/waza_01#210	1	しゃがみ$Q24/$Q34/.$Q47/	웅크려$Q24/$Q34/.$Q47/
 05775	tectext/waza_01#211	1	神楽縫（ホールド）	신악봉（홀드）
 05776	tectext/waza_01#215	28	立ち途中$Q34/	일어서는 중$Q34/
-05777	tectext/waza_01#216	1	摺囃子	접장단
+05777	tectext/waza_01#216	1	摺囃子	접잡자
 05778	tectext/waza_01#219	1	すりばやし	스리바야시
 05779	tectext/waza_01#220	32	ジャンプ$Q34/	점프$Q34/
 05780	tectext/waza_01#221	1	藁束断	고속단
@@ -184,7 +184,7 @@
 05787	tectext/waza_01#234	1	ふしかえりだち	후시카에리다치
 05788	tectext/waza_01#236	1	蹴	축
 05789	tectext/waza_01#239	1	けり	케리
-05790	tectext/waza_01#241	1	響独楽	향독락
+05790	tectext/waza_01#241	1	響独楽	향독악
 05791	tectext/waza_01#244	1	ひびきごま	히비키고마
 05792	tectext/waza_01#246	2	面巻	면권
 05793	tectext/waza_01#249	2	つらまき	츠라마키
@@ -192,7 +192,7 @@
 05795	tectext/waza_01#254	2	はじき	하지키
 05796	tectext/waza_01#261	2	裾巻	거권
 05797	tectext/waza_01#264	2	すそまき	스소마키
-05798	tectext/waza_01#266	2	弾割	탄할
+05798	tectext/waza_01#266	2	弾割	총알 베기
 05799	tectext/waza_01#269	6	はじきわり	하지키와리
 05800	tectext/waza_01#270	32	しゃがみ$Q35/	웅크려$Q35/
 05801	tectext/waza_01#275	27	立ち途中$Q35/	일어서는 중$Q35/
@@ -208,11 +208,11 @@
 05811	tectext/waza_01#296	1	朧神楽	농신악
 05812	tectext/waza_01#299	1	おぼろかぐら	오보로카구라
 05813	tectext/waza_01#300	1	$Q33/+$Q34/ヒット時$Q34/（ジャスト）	$Q33/+$Q34/ 히트 시$Q34/（저스트）
-05814	tectext/waza_01#301	1	神楽重	신악 중
+05814	tectext/waza_01#301	1	神楽重	신악중
 05815	tectext/waza_01#304	1	かぐらがさね	카구라가사네
 05816	tectext/waza_01#306	2	八卦ノ鎬	팔괘호
 05817	tectext/waza_01#309	2	はっけのしのぎ	핫케노시노기
-05818	tectext/waza_01#311	2	六道ノ裁	육도재
+05818	tectext/waza_01#311	2	六道ノ裁	육도의 심판
 05819	tectext/waza_01#314	2	りくどうのさばき	리쿠도노사바키
 05820	tectext/waza_01#316	1	畦縫	휴봉
 05821	tectext/waza_01#319	1	あぜぬい	아제누이
@@ -223,7 +223,7 @@
 05826	tectext/waza_01#329	1	くるまぎり	쿠루마기리
 05827	tectext/waza_01#331	1	腑開	부개
 05828	tectext/waza_01#334	1	ふびらき	후비라키
-05829	tectext/waza_01#336	3	霞	하
+05829	tectext/waza_01#336	3	霞	안개
 05830	tectext/waza_01#339	5	かすみ	카스미
 05831	tectext/waza_01#341	3	居合	거합
 05832	tectext/waza_01#344	5	いあい	이아이
@@ -249,7 +249,7 @@
 05852	tectext/waza_01#404	1	たちくろがね	타치쿠로가네
 05853	tectext/waza_01#406	1	峰炎	봉염
 05854	tectext/waza_01#409	2	みねほむら	미네호무라
-05855	tectext/waza_01#411	1	峰炎～霞	봉염~하
+05855	tectext/waza_01#411	1	峰炎～霞	봉염~안개
 05856	tectext/waza_01#421	1	膝鐘	슬종
 05857	tectext/waza_01#424	1	ひざがね	히자가네
 05858	tectext/waza_01#431	1	独穂巻～居合	독수권~거합
@@ -299,7 +299,7 @@
 05902	tectext/waza_01#531	1	火筒捻	화통념
 05903	tectext/waza_01#534	2	ほづつひねり	호즈츠히네리
 05904	tectext/waza_01#535	1	居合中$Q46/	거합 중$Q46/
-05905	tectext/waza_01#536	1	火筒捻～霞	화통념~하
+05905	tectext/waza_01#536	1	火筒捻～霞	화통념~안개
 05906	tectext/waza_01#545	1	居合中$Q35/	거합 중$Q35/
 05907	tectext/waza_01#546	1	脛折	경절
 05908	tectext/waza_01#549	2	すねおり	스네오리
@@ -324,9 +324,9 @@
 05927	tectext/waza_01#590	1	霞中$Q27/$Q27/	하 중$Q27/$Q27/
 05928	tectext/waza_01#591	1	霞足（後退）	하족（후퇴）
 05929	tectext/waza_01#595	1	霞中$Q30/or$Q31/or$Q32/	하 중$Q30/or$Q31/or$Q32/
-05930	tectext/waza_01#596	1	霞～ジャンプ	하~점프
+05930	tectext/waza_01#596	1	霞～ジャンプ	안개~점프
 05931	tectext/waza_01#600	1	霞中$Q25/	하 중$Q25/
-05932	tectext/waza_01#601	1	霞～伏せ	하~엎드리기
+05932	tectext/waza_01#601	1	霞～伏せ	안개~엎드리기
 05933	tectext/waza_01#605	1	霞中$Q33/	하 중$Q33/
 05934	tectext/waza_01#606	1	一干	일간
 05935	tectext/waza_01#609	1	いっかん	잇칸

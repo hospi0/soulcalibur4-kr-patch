@@ -1,6 +1,6 @@
 # 소울칼리버 IV (PS3) 한글 패치
 
-> **내려받기:** [릴리즈 페이지](https://github.com/hospi0/soulcalibur4-kr-patch/releases/latest) — v0.9.
+> **내려받기:** [릴리즈 페이지](https://github.com/hospi0/soulcalibur4-kr-patch/releases/latest) — v0.91.
 > 아시아판 디스크(BLUS30160)용, **게임 버전 1.03(업데이트 설치)에서 RPCS3 로 확인**했습니다(업데이트 없는 1.00 은 시험하지 않음).
 > 패치는 디스크 쪽 파일만 바꾸고 업데이트 폴더(`dev_hdd0\game\BLUS30160`)는 건드리지 않습니다. 적용 방법·원본 MD5 는 묶음의 readme.txt 에 있습니다.
 >
@@ -8,7 +8,7 @@
 
 ## 적용
 
-1. `SoulCalibur4_PS3_KR_v0.9.zip` 을 풉니다.
+1. `SoulCalibur4_PS3_KR_v0.91.zip` 을 풉니다.
 2. `한글패치_적용.bat` 을 실행하고 게임 폴더(`PS3_GAME` 이 있는 폴더)를 끌어다 놓습니다.
 3. 파일마다 원본 MD5 확인 → 원본 백업 → xdelta 적용 → 결과 MD5 확인 후 덮어씁니다(글 49개 + 글꼴 2개). 되돌리기는 `되돌리기.bat`.
 4. RPCS3 의 시스템 언어를 **한국어** 나 **영어** 로 둡니다(한국어·영어 모두 영어 자리 글을 읽고, 그 자리에 한글이 들어갑니다. 일본어면 일본어가 나옵니다).

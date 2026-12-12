@@ -133,6 +133,19 @@ def restore_brackets(jp, ko):
     return ko
 
 
+def load_series():
+    """work/text/series_override.tsv : 번호 · 새 번역 · 이유 (시리즈 정식 표기 통일, 12-11)"""
+    p = os.path.join(ROOT, 'work', 'text', 'series_override.tsv'); S = {}
+    if os.path.exists(p):
+        for ln in open(p, encoding='utf-8-sig').read().splitlines()[1:]:
+            if ln.strip():
+                no, t, why = (ln.split('\t') + ['', ''])[:3]; S[no] = (t, why)
+    return S
+
+
+SERIES = load_series()
+
+
 def main():
     global WAZA01
     WAZA01 = [ln.split('\t')[:2] for ln in open(os.path.join(ROOT, 'work', 'text', 'waza01_kr.tsv'), encoding='utf-8').read().splitlines()[1:] if ln.strip()]
@@ -148,7 +161,7 @@ def main():
     from r10_reflow import reflow, w as rw
     os.makedirs(OUT, exist_ok=True)
     log = ['번호\t위치\tJP\t수정 전\t수정 후\t이유']
-    n = 0; long_rows = []; seen_manual = set()
+    n = 0; long_rows = []; seen_manual = set(); seen_series = set()
     for f in sorted(glob.glob(os.path.join(SRC, '*.tsv'))):
         lines = open(f, encoding='utf-8-sig').read().splitlines()
         out = [lines[0]]
@@ -193,6 +206,8 @@ def main():
                     t = NL.join(lines_); why.append('원문 폭 %g로 다시 접음' % W)
                 else:
                     long_rows.append((c[0], c[1], len(lines_) - nj - 1))
+            if c[0] in SERIES:                  # 12-11 시리즈 정식 표기 통일(soulcalibur-kr-patch tools/series_apply.py 가 만든 표)
+                t = SERIES[c[0]][0]; why.append('정식 표기: ' + SERIES[c[0]][1]); seen_series.add(c[0])
             if t != before:
                 c[4] = t; n += 1
                 log.append('\t'.join((c[0], c[1], c[3], before, t, ' / '.join(why))))
@@ -200,7 +215,8 @@ def main():
         open(os.path.join(OUT, os.path.basename(f)), 'w', encoding='utf-8', newline='\n').write('\n'.join(out) + '\n')
     open(LOG, 'w', encoding='utf-8-sig', newline='\n').write('\n'.join(log) + '\n')
     assert seen_manual == set(manual), '손질 번호 못 찾음 %s' % (set(manual) - seen_manual)
-    print('바꾼 줄 %d → %s · 기록 %s' % (n, OUT, LOG))
+    assert seen_series == set(SERIES), '정식 표기 번호 못 찾음 %s' % (set(SERIES) - seen_series)
+    print('바꾼 줄 %d → %s · 기록 %s · 정식 표기 %d' % (n, OUT, LOG, len(SERIES)))
     for no, loc, d in long_rows:
         print('  ⚠줄 넘침 %s %s +%d줄 — work/text/manual.tsv 에서 줄여야 함' % (no, loc, d))
 

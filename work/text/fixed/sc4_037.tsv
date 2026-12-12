@@ -140,7 +140,7 @@
 07762	tectext/waza_0b#985	1	鞭状態で$Q40/or$Q37/or$Q43/$Q35/	채찍 상태에서 $Q40/or$Q37/or$Q43/$Q35/
 07763	tectext/waza_0b#995	1	鞭状態で$Q40/$Q33/+$Q34/	채찍 상태에서 $Q40/$Q33/+$Q34/
 07764	tectext/waza_0b#996	1	水精の時間軸～黙する地霊	물의 정령의 시간축~침묵하는 지령
-07765	tectext/waza_0b#999	2	アパス アクシズ	아파스 액시스
+07765	tectext/waza_0b#999	2	アパス アクシズ	아파스 액시즈
 07766	tectext/waza_0b#1000	1	鞭状態で$Q40/$Q33/+$Q34/.$Q33/+$Q34/	채찍 상태에서 $Q40/$Q33/+$Q34/.$Q33/+$Q34/
 07767	tectext/waza_0b#1001	1	水精の時間軸～悦び踊る地霊	물의 정령의 시간축~기뻐 춤추는 지령
 07768	tectext/waza_0b#1006	1	揺らぐ影法師	일렁이는 그림자
@@ -178,11 +178,11 @@
 07800	tectext/waza_0b#1085	1	素霊が交代する（気）中$Q27/$Q34/+$Q35/	소령이 교대한다（기） 중 $Q27/$Q34/+$Q35/
 07801	tectext/waza_0b#1090	1	素霊が交代する（気）中$Q33/+$Q35/	소령이 교대한다（기） 중 $Q33/+$Q35/
 07802	tectext/waza_0c#1	2	流渓翼	유계익
-07803	tectext/waza_0c#4	2	リュウケイヨク	류케요쿠
+07803	tectext/waza_0c#4	2	リュウケイヨク	유계익
 07804	tectext/waza_0c#6	2	風侯	풍후
-07805	tectext/waza_0c#9	2	フウコウ	후코
+07805	tectext/waza_0c#9	2	フウコウ	풍후
 07806	tectext/waza_0c#11	2	紅鋒	홍봉
-07807	tectext/waza_0c#14	3	コウホウ	코호
+07807	tectext/waza_0c#14	3	コウホウ	홍봉
 07808	tectext/waza_0c#16	2	降龍棍	강룡곤
 07809	tectext/waza_0c#19	2	コウリュウコン	코류콘
 07810	tectext/waza_0c#21	2	天覇	천패
@@ -190,7 +190,7 @@
 07812	tectext/waza_0c#26	2	滅法蒼生～準封師	멸법창생~준봉사
 07813	tectext/waza_0c#29	2	メッポウソウセイ～ジュンフウシ	멧포소세~준후시
 07814	tectext/waza_0c#31	2	準封師	준봉사
-07815	tectext/waza_0c#34	3	ジュンフウシ	준후시
+07815	tectext/waza_0c#34	3	ジュンフウシ	준봉사
 07816	tectext/waza_0c#35	2	準封師中$Q33/	준봉사 중 $Q33/
 07817	tectext/waza_0c#36	2	封練乎	봉련호
 07818	tectext/waza_0c#39	2	フウレンコ	후렌코
@@ -200,19 +200,19 @@
 07822	tectext/waza_0c#45	1	立ち途中$Q34/~$Q29/$Q42/$Q34/	서는 도중 $Q34/~$Q29/$Q42/$Q34/
 07823	tectext/waza_0c#50	1	準封師中$Q33/~$Q27/$Q29/$Q34/~$Q29/$Q33/.$Q33/.$Q33/	준봉사 중 $Q33/~$Q27/$Q29/$Q34/~$Q29/$Q33/.$Q33/.$Q33/
 07824	tectext/waza_0c#61	1	双殴棍～軸移動	쌍구곤~축 이동
-07825	tectext/waza_0c#64	1	ソウオウコン	소오콘
+07825	tectext/waza_0c#64	1	ソウオウコン	쌍구곤
 07826	tectext/waza_0c#66	1	崩穿	붕천
-07827	tectext/waza_0c#69	1	ホウセン	호센
+07827	tectext/waza_0c#69	1	ホウセン	팽천
 07828	tectext/waza_0c#76	1	桂棘掃	계극소
-07829	tectext/waza_0c#79	1	ケイキョクソウ	케쿄쿠소
+07829	tectext/waza_0c#79	1	ケイキョクソウ	형극소
 07830	tectext/waza_0c#81	1	凛乎	늠호
-07831	tectext/waza_0c#84	1	リンコ	린코
+07831	tectext/waza_0c#84	1	リンコ	늠호
 07832	tectext/waza_0c#86	2	掃襲棍	소습곤
 07833	tectext/waza_0c#89	2	ソウシュウコン	소슈콘
 07834	tectext/waza_0c#91	1	杲乎	고호
-07835	tectext/waza_0c#94	1	コウコ	코코
+07835	tectext/waza_0c#94	1	コウコ	고호
 07836	tectext/waza_0c#101	1	凛撃棍	늠격곤
-07837	tectext/waza_0c#104	1	リンゲキコン	린게키콘
+07837	tectext/waza_0c#104	1	リンゲキコン	늠격곤
 07838	tectext/waza_0c#106	1	散夜棍	산야곤
 07839	tectext/waza_0c#109	1	サンヤコン	산야콘
 07840	tectext/waza_0c#111	1	殴背棍	구배곤
@@ -220,23 +220,23 @@
 07842	tectext/waza_0c#116	1	掃背棍	소배곤
 07843	tectext/waza_0c#119	1	ソウハイコン	소하이콘
 07844	tectext/waza_0c#121	1	連瀑棍	연폭곤
-07845	tectext/waza_0c#124	2	レンバクコン	렌바쿠콘
+07845	tectext/waza_0c#124	2	レンバクコン	연폭곤
 07846	tectext/waza_0c#126	1	連瀑棍～軸移動	연폭곤~축 이동
 07847	tectext/waza_0c#131	1	瑞牙	서아
 07848	tectext/waza_0c#134	1	ズイガ	즈이가
 07849	tectext/waza_0c#136	1	夜魄	야백
-07850	tectext/waza_0c#139	1	ヤハク	야하쿠
+07850	tectext/waza_0c#139	1	ヤハク	야백
 07851	tectext/waza_0c#141	1	砦牙	채아
-07852	tectext/waza_0c#144	1	サイガ	사이가
+07852	tectext/waza_0c#144	1	サイガ	채아
 07853	tectext/waza_0c#151	1	紅鋒（ディレイ）	홍봉（딜레이）
 07854	tectext/waza_0c#156	2	割襲棍	할습곤
 07855	tectext/waza_0c#159	2	カッシュウコン	캇슈콘
 07856	tectext/waza_0c#161	1	散霞穿	산하천
 07857	tectext/waza_0c#164	1	サンカセン	산카센
 07858	tectext/waza_0c#166	1	捻刺棍	염자곤
-07859	tectext/waza_0c#169	1	ネンシコン	넨시콘
+07859	tectext/waza_0c#169	1	ネンシコン	염자곤
 07860	tectext/waza_0c#171	1	箒星	추성
-07861	tectext/waza_0c#174	1	ソウセイ	소세
+07861	tectext/waza_0c#174	1	ソウセイ	추성
 07862	tectext/waza_0c#176	1	紡糸勁	방사경
 07863	tectext/waza_0c#179	1	ボウシケイ	보시케
 07864	tectext/waza_0c#181	1	戟砕貫	극쇄관
@@ -254,13 +254,13 @@
 07876	tectext/waza_0c#216	1	割背棍	할배곤
 07877	tectext/waza_0c#219	1	カツハイコン	카츠하이콘
 07878	tectext/waza_0c#221	1	刈撃蹴	예격축
-07879	tectext/waza_0c#224	1	ガイゲキシュウ	가이게키슈
+07879	tectext/waza_0c#224	1	ガイゲキシュウ	예격축
 07880	tectext/waza_0c#226	1	尸穿	시천
-07881	tectext/waza_0c#229	1	シセン	시센
+07881	tectext/waza_0c#229	1	シセン	시천
 07882	tectext/waza_0c#231	1	戒猜蹴	계시축
-07883	tectext/waza_0c#234	1	カイサイシュウ	카이사이슈
+07883	tectext/waza_0c#234	1	カイサイシュウ	계시축
 07884	tectext/waza_0c#236	1	帥穿	수천
-07885	tectext/waza_0c#239	1	スイセン	스이센
+07885	tectext/waza_0c#239	1	スイセン	수천
 07886	tectext/waza_0c#241	2	薙撃蹴	치격축
 07887	tectext/waza_0c#244	2	テイゲキシュウ	테게키슈
 07888	tectext/waza_0c#246	1	戒錐蹴	계추축
@@ -278,23 +278,23 @@
 07900	tectext/waza_0c#284	1	テイハイシュウ	테하이슈
 07901	tectext/waza_0c#286	1	幾喝	기갈
 07902	tectext/waza_0c#287	1	$Q120/×６	$Q120/×６
-07903	tectext/waza_0c#289	1	キカツ	키카츠
+07903	tectext/waza_0c#289	1	キカツ	기갈
 07904	tectext/waza_0c#291	1	衆轟陣（中段）	중굉진（중단）
 07905	tectext/waza_0c#294	2	シュウゴウジン	슈고진
 07906	tectext/waza_0c#296	1	開三宝	개삼보
-07907	tectext/waza_0c#299	1	カイサンポウ	카이산포
+07907	tectext/waza_0c#299	1	カイサンポウ	개삼보
 07908	tectext/waza_0c#301	1	衆轟陣（下段）	중굉진（하단）
 07909	tectext/waza_0c#306	1	捧三宝	봉삼보
-07910	tectext/waza_0c#309	1	ホウサンポウ	호산포
+07910	tectext/waza_0c#309	1	ホウサンポウ	봉삼보
 07911	tectext/waza_0c#311	1	龍吼	용후
 07912	tectext/waza_0c#312	15	$Q121/×６	$Q121/×６
 07913	tectext/waza_0c#314	1	リュウコウ	류코
 07914	tectext/waza_0c#315	6	しゃがみ$Q33/+$Q34/	앉기 $Q33/+$Q34/
 07915	tectext/waza_0c#316	1	輝扇	휘선
-07916	tectext/waza_0c#319	1	キセン	키센
+07916	tectext/waza_0c#319	1	キセン	휘선
 07917	tectext/waza_0c#320	1	ダウン中$Q33/+$Q34/	다운 중 $Q33/+$Q34/
 07918	tectext/waza_0c#321	2	煌雷火	황뢰화
-07919	tectext/waza_0c#324	4	コウライカ	코라이카
+07919	tectext/waza_0c#324	4	コウライカ	황뢰화
 07920	tectext/waza_0c#325	1	ダウン中$Q33/+$Q34/.$Q36/	다운 중 $Q33/+$Q34/.$Q36/
 07921	tectext/waza_0c#326	2	煌雷火（キャンセル）	황뢰화（캔슬）
 07922	tectext/waza_0c#330	1	ダウン中$Q33/+$Q34/.$Q35/	다운 중 $Q33/+$Q34/.$Q35/
@@ -303,7 +303,7 @@
 07925	tectext/waza_0c#336	1	散颱羅漢靠	산태나한고
 07926	tectext/waza_0c#339	1	サンタイラカンコウ	산타이라칸코
 07927	tectext/waza_0c#341	1	戒越蹴	계월축
-07928	tectext/waza_0c#344	1	カイエツシュウ	카이에츠슈
+07928	tectext/waza_0c#344	1	カイエツシュウ	계월축
 07929	tectext/waza_0c#346	1	虚牙	허아
 07930	tectext/waza_0c#349	3	キョガ	쿄가
 07931	tectext/waza_0c#351	1	虚牙～うつ伏せダウン	허아~엎드린 다운
@@ -316,44 +316,44 @@
 07938	tectext/waza_0c#376	1	掴雷羅漢靠	괵뢰나한고
 07939	tectext/waza_0c#379	1	カクライラカンコウ	카쿠라이라칸코
 07940	tectext/waza_0c#381	1	翔双棍	상쌍곤
-07941	tectext/waza_0c#384	1	ショウソウコン	쇼소콘
+07941	tectext/waza_0c#384	1	ショウソウコン	상쌍곤
 07942	tectext/waza_0c#386	1	飛廉	비렴
-07943	tectext/waza_0c#389	1	ヒレン	히렌
+07943	tectext/waza_0c#389	1	ヒレン	비렴
 07944	tectext/waza_0c#391	1	沛乎	패호
-07945	tectext/waza_0c#394	1	ハイコ	하이코
+07945	tectext/waza_0c#394	1	ハイコ	패호
 07946	tectext/waza_0c#396	1	山斗杯	산두배
 07947	tectext/waza_0c#399	1	サントハイ	산토하이
 07948	tectext/waza_0c#400	1	ダウン中$Q33/+$Q35/	다운 중 $Q33/+$Q35/
 07949	tectext/waza_0c#401	1	煌翼閃	황익섬
-07950	tectext/waza_0c#404	1	コウヨクセン	코요쿠센
+07950	tectext/waza_0c#404	1	コウヨクセン	황익섬
 07951	tectext/waza_0c#416	1	麟掌	인장
 07952	tectext/waza_0c#419	1	リンショウ	린쇼
 07953	tectext/waza_0c#421	1	玄武	현무
-07954	tectext/waza_0c#424	1	ゲンブ	겐부
+07954	tectext/waza_0c#424	1	ゲンブ	현무
 07955	tectext/waza_0c#426	1	玄翼	현익
-07956	tectext/waza_0c#429	1	ゲンヨク	겐요쿠
+07956	tectext/waza_0c#429	1	ゲンヨク	현익
 07957	tectext/waza_0c#431	1	耀乎	요호
-07958	tectext/waza_0c#434	1	ヨウコ	요코
+07958	tectext/waza_0c#434	1	ヨウコ	요호
 07959	tectext/waza_0c#436	1	糾乎	규호
-07960	tectext/waza_0c#439	2	キュウコ	큐코
+07960	tectext/waza_0c#439	2	キュウコ	규호
 07961	tectext/waza_0c#441	1	糾乎（ディレイ）	규호（딜레이）
 07962	tectext/waza_0c#446	1	輪廻	윤회
-07963	tectext/waza_0c#449	1	リンネ	린네
+07963	tectext/waza_0c#449	1	リンネ	윤회
 07964	tectext/waza_0c#451	1	巌衝棍	암충곤
-07965	tectext/waza_0c#454	2	ガンショウコン	간쇼콘
+07965	tectext/waza_0c#454	2	ガンショウコン	암충곤
 07966	tectext/waza_0c#456	1	巌衝棍（カウンター）	암충곤（카운터）
 07967	tectext/waza_0c#466	1	白穿牙	백천아
-07968	tectext/waza_0c#469	1	ハクセンガ	하쿠센가
+07968	tectext/waza_0c#469	1	ハクセンガ	백천아
 07969	tectext/waza_0c#471	1	蛇顎棍	사악곤
 07970	tectext/waza_0c#474	1	ジャガクコン	자가쿠콘
 07971	tectext/waza_0c#476	1	雷侯	뇌후
-07972	tectext/waza_0c#479	1	ライコウ	라이코
+07972	tectext/waza_0c#479	1	ライコウ	뇌후
 07973	tectext/waza_0c#481	1	蛇渦泉	사와천
 07974	tectext/waza_0c#484	1	ジャカセン	자카센
 07975	tectext/waza_0c#491	1	胡沙蹴	호사축
-07976	tectext/waza_0c#494	1	コサシュウ	코사슈
+07976	tectext/waza_0c#494	1	コサシュウ	호사축
 07977	tectext/waza_0c#496	1	梟首	효수
-07978	tectext/waza_0c#499	1	キョウシュ	쿄슈
+07978	tectext/waza_0c#499	1	キョウシュ	효수
 07979	tectext/waza_0c#501	1	紂鼎	주정
 07980	tectext/waza_0c#504	1	チュウテイ	추테
 07981	tectext/waza_0c#506	1	夏楚	하초
